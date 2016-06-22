@@ -1,0 +1,1 @@
+This is first android apps, first do if you want to develop android apps. Visit to my blog http://dedyyuristiawan.blogspot.com if you want more about develop android apps.
